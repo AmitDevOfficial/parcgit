@@ -1,0 +1,13 @@
+name: Amit GitHub Action
+
+on: 
+  push:
+      branch: [main]
+
+jobs: 
+    demo:
+      runs-on: ubuntu-latest
+
+    steps:
+      - name: Greetings
+        run: echo "Hello Good Morning"
